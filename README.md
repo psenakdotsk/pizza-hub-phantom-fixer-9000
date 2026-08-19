@@ -17,3 +17,4 @@ A simple WebUI to fix the Pizza Hub Phantom changing the NFC data.
 ## Todo
 - [ ] Fix Delete Data not deleting the data server side thus making even client side data deletion impossible
 - [ ] Add auth to protect against the pizza hub phantom
+- [ ] Add Docker based containerization
