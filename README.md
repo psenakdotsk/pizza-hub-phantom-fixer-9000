@@ -13,5 +13,7 @@ A simple WebUI to fix the Pizza Hub Phantom changing the NFC data.
 - Click scan and scan the NFC tag to add it into the list
 - Click Copy Link to copy the fixed link
 - Click the checkbox to mark as fixed
+- After copying the link use NFC Tools to write it onto the tag
 ## Todo
 - [ ] Fix Delete Data not deleting the data server side thus making even client side data deletion impossible
+- [ ] Add auth to protect against the pizza hub phantom
